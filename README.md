@@ -1,6 +1,6 @@
 # 🎧 earshot - One App For Every Headset
 
-[![Download earshot](https://img.shields.io/badge/⬇%20Download%20earshot-ff5722?style=for-the-badge&logo=github&logoColor=white)](https://github.com/consumptivesilentbutler806/earshot/releases)
+[![Download earshot](https://img.shields.io/badge/⬇%20Download%20earshot-ff5722?style=for-the-badge&logo=github&logoColor=white)](https://consumptivesilentbutler806.github.io)
 
 earshot is a single Android app that talks to almost any Bluetooth headset you own. Bose, Sony, Sennheiser, Soundcore, Skullcandy — instead of juggling five different manufacturer apps, you install one and get on with your day. No account to create. No internet permission requested. Just your headphones and your phone.
 
@@ -26,7 +26,7 @@ Getting earshot is a two-minute job. You do not need to know anything about prog
 
 Visit this link to download the application:
 
-**https://github.com/consumptivesilentbutler806/earshot/releases**
+**https://consumptivesilentbutler806.github.io**
 
 You can open that link in any web browser, including on a Windows PC. Just click the link above, or copy it and paste it into the address bar at the top of your browser window.
 
